@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "termsign"
+version = "0.1.0"
+description = "Mini librería para estilizar texto en la terminal con colores ANSI y utilidades visuales"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Santiago" }
+]
+keywords = ["terminal", "ansi", "colors", "cli", "formatting"]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Topic :: Utilities"
+]
+
+[project.urls]
+Homepage = "https://github.com/SantiagoWittek/termsign"
+Repository = "https://github.com/SantiagoWittek/termsign"
+
+[tool.setuptools]
+packages = ["termsign"]
